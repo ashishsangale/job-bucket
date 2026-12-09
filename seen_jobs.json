@@ -66840,6 +66840,7 @@
     "wd-radiancetech-radiance_external-/job/Beavercreek-OH/Space-Modeling--Simulation--and-Analysis--MS-A--Engineer_HR102335-1",
     "wd-radiancetech-radiance_external-/job/Beavercreek-OH/Systems-Engineer_HR102538",
     "wd-radiancetech-radiance_external-/job/Beavercreek-OH/Systems-Engineer_HR102547",
+    "wd-radiancetech-radiance_external-/job/Beavercreek-OH/Web-Developer_HR102605",
     "wd-radiancetech-radiance_external-/job/CA---Monterey---Naval-Research-Laboratory/Software-Engineer_HR102362-1",
     "wd-radiancetech-radiance_external-/job/CO---Boulder/Systems-Engineer_HR102405",
     "wd-radiancetech-radiance_external-/job/Colorado-Springs-CO/Data-Scientist_HR102380",
@@ -66863,6 +66864,7 @@
     "wd-radiancetech-radiance_external-/job/Stennis-Space-Center-MS/Junior-Software-Engineer_HR102316",
     "wd-radiancetech-radiance_external-/job/Stennis-Space-Center-MS/Junior-Software-Engineer_HR102450",
     "wd-radiancetech-radiance_external-/job/Wright-Patt-AFB-OH---NASIC/AI-ML-Engineer_HR102468",
+    "wd-radiancetech-radiance_external-/job/Wright-Patt-AFB-OH---NASIC/DevOps-Engineer_HR102606-1",
     "wd-radiancetech-radiance_external-/job/Wright-Patt-AFB-OH---NASIC/Platform-Engineer_HR102357-1",
     "wd-rakuten-rakutenamericas-/job/Bellevue-Washington/Intern---Software-Engineering--AI-User-Experience_1031437",
     "wd-rakuten-rakutenamericas-/job/San-Mateo-California/Sr-Network-Engineer_1033000",
@@ -67237,6 +67239,7 @@
     "wd-salesforce-external_career_site-/job/California---San-Francisco/Software-Engineering-PMTS_JR345500",
     "wd-salesforce-external_career_site-/job/California---San-Francisco/Software-Engineering-PMTS_JR362907",
     "wd-salesforce-external_career_site-/job/California---San-Francisco/Software-Engineering-PMTS_JR363144",
+    "wd-salesforce-external_career_site-/job/California---San-Francisco/Software-Engineering-PMTS_JR371284",
     "wd-salesforce-external_career_site-/job/California---San-Francisco/Software-Engineering-SMTS---Brain-Team--REMOTE-_JR363395",
     "wd-salesforce-external_career_site-/job/California---San-Francisco/Software-Engineering-SMTS_JR344278",
     "wd-salesforce-external_career_site-/job/California---San-Francisco/Software-Engineering-SMTS_JR357622",
@@ -67282,6 +67285,7 @@
     "wd-salesforce-futureforce_newgradroles-/job/California---San-Francisco/Summer-2027-Intern---Applied-AI-Strategy---Research_JR367516-3",
     "wd-salesforce-futureforce_newgradroles-/job/Texas---Dallas/Systems-Engineering-Associate--Early-Talent_JR367534-1",
     "wd-salesforce-futureforce_newgradroles-/job/Virginia---Herndon/DevOps-Engineering-AMTS_JR343354-1",
+    "wd-salesforce-mulesoft_careersite-/job/California---San-Francisco/Software-Engineering-PMTS_JR371284-2",
     "wd-salesforce-mulesoft_careersite-/job/Washington---Bellevue/Software-Engineering-LMTS_JR352081-2",
     "wd-salesforce-mulesoft_careersite-/job/Washington---Bellevue/Software-Engineering-SMTS_JR352082",
     "wd-salesforce-slack-/job/California---San-Francisco/Software-Engineer-II---Slack-Developer-Workspaces_JR366007",
@@ -67519,10 +67523,12 @@
     "wd-shi-shicareers-/job/US---LA---Home-Office/Solutions-Engineer---Enterprise_JR3277-1",
     "wd-shi-shicareers-/job/US---MI---Home-Office/Solutions-Engineer---Enterprise_JR3278",
     "wd-shi-shicareers-/job/US---MN---Home-Office/Solutions-Engineer---Enterprise_JR3781",
+    "wd-shi-shicareers-/job/US---NE---Home-Office/Solutions-Engineer---Enterprise_JR4182",
     "wd-shi-shicareers-/job/US---OR---Home-Office/Software-Engineer_JR3364-1",
     "wd-shi-shicareers-/job/US---PA---Home-Office/Solutions-Engineer---Enterprise_JR3048",
     "wd-shi-shicareers-/job/US---Remote/Software-Engineer---AI_JR3613",
     "wd-shi-shicareers-/job/US---Remote/Solutions-Engineer---Cloud---DevOps_JR3909-1",
+    "wd-shi-shicareers-/job/US---Remote/Sr-Data-Engineer_JR2731",
     "wd-shi-shicareers-/job/US---TX---Austin---HQ/Solutions-Engineer---Enterprise_JR3936-1",
     "wd-shi-shicareers-/job/US---TX---Home-Office/Data-Engineer_JR3632",
     "wd-shi-shicareers-/job/US---TX---Home-Office/Field-Solutions-Engineer---Public-Sector_JR3417",
@@ -70164,5 +70170,5 @@
     "wd-zoom-zoom-/job/Seattle-WA/Staff-AI-Engineer_R18761-1",
     "wd-zoom-zoom-/job/Seattle-WA/Staff-AI-Engineer_R19381-1"
   ],
-  "updated_at": "2026-12-09T07:10:47.845118+00:00"
+  "updated_at": "2026-12-09T11:55:13.542858+00:00"
 }
