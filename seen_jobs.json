@@ -3320,6 +3320,7 @@
     "ashby-deepl-8d258c9c-f3d2-40cc-ba19-1be287445141",
     "ashby-deepl-b14178e6-7ad2-4195-8934-1f94503a4918",
     "ashby-delinea-0166bfca-1624-4715-9cce-1f0daaa663ff",
+    "ashby-delinea-0745afb3-8956-4a44-9dbe-a1a3048e688f",
     "ashby-delinea-15e29247-e9c3-44ef-b8fa-e0e7c55c0944",
     "ashby-delinea-41b4d50e-7bb1-4217-b904-129a83701edf",
     "ashby-delinea-4ffd93ff-91a0-4d16-b7ce-6fb6e93bd3f3",
@@ -3436,6 +3437,7 @@
     "ashby-dust-3d40a4e8-4d40-42b5-80b1-6940ea3b6649",
     "ashby-dust-7207f358-42a5-4c4d-b7ee-142b1d9dba04",
     "ashby-duvo-23feed80-3cae-4a73-a578-780ed0bc0f4a",
+    "ashby-dyna-robotics-1c66aa32-f782-45fa-b0d6-7d246959b4d2",
     "ashby-dyna-robotics-1cc046ce-32d7-43ad-bfea-a97214de9837",
     "ashby-dyna-robotics-2cdf8c99-54ee-4520-9b76-4806e335b7e9",
     "ashby-dyna-robotics-869b09e4-33cd-48a7-b937-3f3cbcec6b92",
@@ -3549,6 +3551,7 @@
     "ashby-embedding-vc-c7556b13-3332-4541-b0ec-42872eda7b51",
     "ashby-embedding-vc-f7e71416-4a84-4690-906e-83b0fd637242",
     "ashby-empirical-security-1d3037a7-76df-4ebf-9a06-462902a9b8d8",
+    "ashby-empirical-security-99125a1c-ea07-499e-a056-5ae0848f58b7",
     "ashby-endex-5c6b360f-94ea-404e-8929-def23aaa0a9a",
     "ashby-endex-6195df56-d33f-4ba7-81b4-80d087cb4ddc",
     "ashby-endex-bf25b768-40e0-42ef-8b29-803371051a1e",
@@ -7131,6 +7134,7 @@
     "ashby-sent-82ae2a43-0005-4fdf-9bb9-4bf1ea6a543f",
     "ashby-sent-db6bbfaf-ba52-4cec-87c8-27bf1c5b7ca7",
     "ashby-sentilink-0ccde7e2-654c-4a86-ab82-d74eb445582c",
+    "ashby-sentilink-4e599acf-ec79-4d07-af26-a15062a2a7f5",
     "ashby-sentilink-5217d6c6-2140-4956-89c3-640088c29ffe",
     "ashby-sentilink-9bc3de0b-1638-4310-8df1-2dd965f0bdf4",
     "ashby-sentilink-b3ad3110-4217-478a-8763-efd40869c4e6",
@@ -70798,5 +70802,5 @@
     "wd-zoom-zoom-/job/Seattle-WA/Staff-AI-Engineer_R18761-1",
     "wd-zoom-zoom-/job/Seattle-WA/Staff-AI-Engineer_R19381-1"
   ],
-  "updated_at": "2026-12-12T11:20:22.613775+00:00"
+  "updated_at": "2026-12-12T14:53:29.353904+00:00"
 }
