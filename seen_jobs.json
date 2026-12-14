@@ -59646,6 +59646,8 @@
     "wd-capitalone-capital_one-/job/New-York-NY/Data-Engineer-4---Payment-Networks_R1001573-1",
     "wd-capitalone-capital_one-/job/New-York-NY/Front-end-Engineer-4_R1002096-1",
     "wd-capitalone-capital_one-/job/New-York-NY/Full-Stack-Engineer-4--Bank-Technology-_R1004522-1",
+    "wd-capitalone-capital_one-/job/New-York-NY/Full-Stack-Engineer-4_R1001431-1",
+    "wd-capitalone-capital_one-/job/New-York-NY/Full-Stack-Engineer-4_R1001433-1",
     "wd-capitalone-capital_one-/job/New-York-NY/Full-Stack-Engineer-4_R1002025-1",
     "wd-capitalone-capital_one-/job/New-York-NY/Full-Stack-Engineer-4_R1002055-1",
     "wd-capitalone-capital_one-/job/New-York-NY/Full-Stack-Engineer-4_R1002498-1",
@@ -59669,6 +59671,7 @@
     "wd-capitalone-capital_one-/job/New-York-NY/Machine-Learning-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1001617-1",
     "wd-capitalone-capital_one-/job/New-York-NY/Machine-Learning-Engineer-4_R1003405-1",
     "wd-capitalone-capital_one-/job/New-York-NY/Mobile-Engineer-4_R1005399-1",
+    "wd-capitalone-capital_one-/job/Philadelphia-PA/Full-stack-Engineer-4_R1001922-1",
     "wd-capitalone-capital_one-/job/Plano-TX/Data-Engineer-4--Auto-Data-Platforms_R1003878-1",
     "wd-capitalone-capital_one-/job/Plano-TX/Data-Engineer-4--Auto-Data-Platforms_R1005583-1",
     "wd-capitalone-capital_one-/job/Plano-TX/Data-Engineer-4_R1001699-1",
@@ -59698,6 +59701,7 @@
     "wd-capitalone-capital_one-/job/Plano-TX/Full-stack-Engineer-4--Enterprise-CI-CD--AWS--Python--Groovy-_R1002193-1",
     "wd-capitalone-capital_one-/job/Plano-TX/Full-stack-Engineer-4--Go---Kubernetes---Cloud-Operations-Resilience-Engineering-_R1002300-1",
     "wd-capitalone-capital_one-/job/Plano-TX/Full-stack-Engineer-4--Java---Go-_R1005413-1",
+    "wd-capitalone-capital_one-/job/Plano-TX/Full-stack-Engineer-4--Java--Golang--AWS---Enterprise-Platforms-Technology-_R1007373-1",
     "wd-capitalone-capital_one-/job/Plano-TX/Full-stack-Engineer-4--Java--Golang--AWS-_R1004485-1",
     "wd-capitalone-capital_one-/job/Plano-TX/Full-stack-Engineer-4--Java--Golang--AWS-_R1004486",
     "wd-capitalone-capital_one-/job/Plano-TX/Full-stack-Engineer-4--Java--Python--AWS-_R1001456-1",
@@ -59752,6 +59756,7 @@
     "wd-capitalone-capital_one-/job/Richmond-VA/Full-stack-Engineer-4--Go--AWS-_R1002264-1",
     "wd-capitalone-capital_one-/job/Richmond-VA/Full-stack-Engineer-4--Java--Python--AWS--Spark-_R1001880-1",
     "wd-capitalone-capital_one-/job/Richmond-VA/Full-stack-Engineer-4--Python--Java-_R1001276-1",
+    "wd-capitalone-capital_one-/job/Richmond-VA/Full-stack-Engineer-4--TypeScript--Nodejs-_R1007455-1",
     "wd-capitalone-capital_one-/job/Richmond-VA/Full-stack-Engineer-4_R1001265-1",
     "wd-capitalone-capital_one-/job/Richmond-VA/Full-stack-Engineer-4_R1001306-1",
     "wd-capitalone-capital_one-/job/Richmond-VA/Full-stack-Engineer-4_R1001644-1",
@@ -70718,6 +70723,7 @@
     "wd-xenergy-x-energyus-/job/Rockville-MD/Software-Engineer-III--AI-Digital---Engineering-Software_R101224",
     "wd-xenergy-x-energyus-/job/Rockville-MD/Software-Engineer-III--Forward-Deployed_R101128",
     "wd-xenergy-x-energyus-/job/Rockville-MD/Software-Engineer-V--AI-Digital---Engineering-Software_R101225",
+    "wd-xylem-xylem-careers-/job/Alpharetta-Forsyth-Georgia/Field-Service-Engineer-IV_R51718",
     "wd-xylem-xylem-careers-/job/Charlotte-North-Carolina/Sr-Angular-Developer_R49524",
     "wd-xylem-xylem-careers-/job/Holland-Michigan-Office/Application-Engineer_R49767-1",
     "wd-xylem-xylem-careers-/job/Holland-Michigan/Engineer-II_R51012",
@@ -70871,5 +70877,5 @@
     "wd-zoom-zoom-/job/Seattle-WA/Staff-AI-Engineer_R18761-1",
     "wd-zoom-zoom-/job/Seattle-WA/Staff-AI-Engineer_R19381-1"
   ],
-  "updated_at": "2026-12-13T23:52:58.046359+00:00"
+  "updated_at": "2026-12-14T05:51:52.451659+00:00"
 }
