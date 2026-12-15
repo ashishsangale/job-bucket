@@ -59973,6 +59973,8 @@
     "wd-cfindustries-careers-/job/DonaldsonvilleLA/Project-Engineer_R0008447",
     "wd-cfindustries-careers-/job/DonaldsonvilleLA/Rotating-Equipment-Engineer_R0008271",
     "wd-cfindustries-careers-/job/WaggamanLA/Engineer_R0008442",
+    "wd-cfindustries-careers-/job/WoodwardOK/Project-Engineer_R0008499",
+    "wd-cfindustries-careers-/job/WoodwardOK/Project-Engineer_R0008500",
     "wd-cgg-viridiencareers-/job/Houston-United-States-of-America/Graphical-Software-Developer_JR101297-1",
     "wd-cgg-viridiencareers-/job/Houston-United-States-of-America/Junior-Buyer--IT--Software---Indirect-Procurement-_JR101353",
     "wd-cgg-viridiencareers-/job/Houston-United-States-of-America/Junior-Platform-Engineer---Developer-Platform---DevOps-Tooling_JR101375-1",
@@ -60318,8 +60320,10 @@
     "wd-cni-cni-/job/Remote/Solutions-Engineer-II_R9789",
     "wd-cni-cni-/job/Remote/Systems-Integration-Engineer-II_R9586",
     "wd-cni-cni-/job/Remote/Test-Engineer_R9376",
+    "wd-cni-cni-/job/Silver-Spring-MD/BI-QlikSense-Software-Developer_R9858-1",
     "wd-cni-cni-/job/Silver-Spring-MD/QlikSense-Software-Developer_R9809",
     "wd-cni-cni-/job/Silver-Spring-MD/Software-Test-Engineer_R9808-1",
+    "wd-cni-cni-/job/Silver-Spring-MD/Test-Engineer-II_R9848",
     "wd-cnx-external_global-/job/Omaha-NE-68122/Java-Full-stack-Developer_R1719836",
     "wd-cnx-external_global-/job/Omaha-NE-68179/AI-ML-Engineer_R1741321-3",
     "wd-cnx-external_global-/job/Omaha-NE-68179/Java-Full-stack-Developer--NoSQl-and-Solr-exp-_R1751540",
@@ -60680,6 +60684,7 @@
     "wd-cree-ext-/job/Durham-North-Carolina/Project-Management-Engineer_26-810",
     "wd-cree-ext-/job/Durham-North-Carolina/Quality-Systems-Engineer_26-707",
     "wd-cree-ext-/job/Durham-North-Carolina/Test-Engineer---Semiconductor-Test-Tool-Development_26-921",
+    "wd-cree-ext-/job/Fayetteville-Arkansas/Sr-Simulation-Engineer_26-1138",
     "wd-cree-ext-/job/Fayetteville-Arkansas/Test-Bench-Development-Engineer_26-745",
     "wd-cree-ext-/job/Fayetteville-Arkansas/Test-Engineer_26-332",
     "wd-cree-ext-/job/Marcy-New-York/Staff-Metrology-Engineer_26-652",
@@ -60771,6 +60776,7 @@
     "wd-crowdstrike-crowdstrikecareers-/job/USA---Sunnyvale-CA/Sr-Vulnerability-Management-Engineer--Remote-_R25646",
     "wd-crowdstrike-crowdstrikecareers-/job/USA---Sunnyvale-CA/Sr-Windows-Sensor-Engineer_R29553",
     "wd-crowe-external_careers-/job/Chicago-IL-USA/D365-ERP-Technical-Intern_R-71039",
+    "wd-crownholdings-crownholdings-/job/OH---Dayton/Supervisor--Plant-Production_JR105632",
     "wd-cryoport-external-/job/Remote---USA/Staff-Software-Engineer--Contingent-_JR101648",
     "wd-csgi-csgcareers-/job/Indonesia-Remote/Software-Engineer-Grad_32354-1",
     "wd-csgi-csgcareers-/job/United-States-Remote/Operational-Engineer-II_32124",
@@ -61045,6 +61051,7 @@
     "wd-danafarber-dana-farbernonrecruit-/job/Boston-Job-Posting-Location/Sr-Software-Engineer_JR-7672",
     "wd-danaher-danaherjobs-/job/Cincinnati-Ohio-United-States/Staff-Engineer--Systems_R1320240-1",
     "wd-danaher-danaherjobs-/job/Duncan-South-Carolina-United-States/Quality-Engineer--Complaint-Handling----Duncan--SC_R1313148",
+    "wd-danaher-danaherjobs-/job/USA---Remote/Engineer--Privileged-Access-Management---USA-Remote_R1324370",
     "wd-danaher-danaherjobs-/job/USA---Remote/Sr-Engineer--Application-Security---USA-Remote_R1316755-1",
     "wd-danaher-danaherjobs-/job/USA---Remote/Staff-DevOps-Automation-Engineer---USA-Remote_R1318771",
     "wd-danaher-danaherjobs-/job/Washington-DC-United-States/Sr-AI-Engineer_R1314269",
@@ -61616,6 +61623,7 @@
     "wd-erm-erm_careers-/job/Charleston-West-Virginia/Consulting-Associate--Engineer_R00031612-1",
     "wd-erm-erm_careers-/job/Charleston-West-Virginia/Consulting-Associate--Engineer_R00032537-1",
     "wd-erm-erm_careers-/job/Charleston-West-Virginia/Consulting-Associate--Engineer_R00032642",
+    "wd-erm-erm_careers-/job/Philadelphia-Pennsylvania/Consulting-Associate--Engineering--Remediation_R00033098-1",
     "wd-erm-erm_experiencedprofessionals-/job/Charleston-West-Virginia/Consulting-Associate--Engineer_R00031612",
     "wd-erpa-erpa-/job/Remote-FL/Data-Engineer_R1016",
     "wd-erpa-erpa-/job/Remote-NC/DevOps-Engineer_R1051",
@@ -70889,5 +70897,5 @@
     "wd-zoom-zoom-/job/Seattle-WA/Staff-AI-Engineer_R18761-1",
     "wd-zoom-zoom-/job/Seattle-WA/Staff-AI-Engineer_R19381-1"
   ],
-  "updated_at": "2026-12-14T14:34:21.063629+00:00"
+  "updated_at": "2026-12-15T02:32:18.493303+00:00"
 }
