@@ -8765,6 +8765,7 @@
     "gh-6sense-8444302",
     "gh-8thlightrebuild-7685620003",
     "gh-8thlightrebuild-8198306003",
+    "gh-8thlightrebuild-8238596003",
     "gh-9thwayinsignia-4521589008",
     "gh-9thwayinsignia-5032201008",
     "gh-9thwayinsignia-5032205008",
@@ -21369,6 +21370,7 @@
     "gh-fanaticsfbg-4533037009",
     "gh-fanaticsfbg-4551113009",
     "gh-fanaticsfbg-4559039009",
+    "gh-fanaticsfbg-4559756009",
     "gh-fanduel-7524004",
     "gh-fanduel-7524024",
     "gh-fanduel-7611198",
@@ -31458,6 +31460,7 @@
     "gh-point72-8932968002",
     "gh-point72-8932969002",
     "gh-point72-8959723002",
+    "gh-point72-8987317002",
     "gh-pointc-5236086008",
     "gh-pointc-5236213008",
     "gh-pointc-5282753008",
@@ -31914,6 +31917,7 @@
     "gh-qualtrics-8346858",
     "gh-qualtrics-8354384",
     "gh-qualtrics-8357630",
+    "gh-qualtrics-8448295",
     "gh-qualtrics-8485656",
     "gh-quanata-6008106004",
     "gh-quanata-6087868004",
@@ -32326,6 +32330,8 @@
     "gh-rebuildmanufacturing-4755883005",
     "gh-rebuildmanufacturing-4758313005",
     "gh-rebuildmanufacturing-4760033005",
+    "gh-rebuildmanufacturing-4764911005",
+    "gh-rebuildmanufacturing-4764941005",
     "gh-recast-5233344008",
     "gh-recidiviz-4664444006",
     "gh-recidiviz-4677327006",
@@ -71686,5 +71692,5 @@
     "wd-zoom-zoom-/job/Seattle-WA/Staff-AI-Engineer_R18761-1",
     "wd-zoom-zoom-/job/Seattle-WA/Staff-AI-Engineer_R19381-1"
   ],
-  "updated_at": "2026-12-18T13:15:34.267323+00:00"
+  "updated_at": "2026-12-18T15:00:01.332485+00:00"
 }
