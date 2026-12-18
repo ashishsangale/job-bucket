@@ -3626,6 +3626,8 @@
     "ashby-embedding-vc-7e070354-747c-44f1-9490-aa231cdb7530",
     "ashby-embedding-vc-930fea63-4fcb-4b84-96ec-9aa5da111329",
     "ashby-embedding-vc-9621e073-22b8-46c8-a834-77efed82868a",
+    "ashby-embedding-vc-9b64636b-1c48-421e-9e8c-d2ce35e42fd1",
+    "ashby-embedding-vc-9f962a09-2ee9-4ec3-83f7-450f60461bab",
     "ashby-embedding-vc-ac297f8c-6739-42c0-b815-af07465cf70b",
     "ashby-embedding-vc-b49531ff-4850-4bab-8fbf-72a8ec299e60",
     "ashby-embedding-vc-b821e16b-3272-4650-af67-de16eeeb4010",
@@ -6155,6 +6157,7 @@
     "ashby-openai-e5e1a914-79b6-4cf5-929a-01671d8ec4cd",
     "ashby-openai-e6e5e4b6-a1d9-4a4e-beef-8d3befef08c0",
     "ashby-openai-e70a2b94-17d7-4083-a028-943bae53d126",
+    "ashby-openai-e7562d50-063b-498e-a834-a8ff067e3b3e",
     "ashby-openai-e7a4ee23-138a-4004-916e-72a452e7d115",
     "ashby-openai-e8e7fd72-bc4e-4717-8a67-81e4798372c7",
     "ashby-openai-e9551d67-d247-483f-8e5b-1d6002ce9f3a",
@@ -8194,6 +8197,7 @@
     "ashby-triumph-arcade-714a3b99-8a7d-4f0a-9944-d2d0cbb8bbca",
     "ashby-triumph-arcade-8863c7e0-60a5-4775-b15b-d0e46329a230",
     "ashby-triumph-arcade-ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88",
+    "ashby-triumph-arcade-e31c8de8-aecc-49a6-b4e2-3e28b5e5c0b2",
     "ashby-troveo-52258ed4-4506-4aab-91bb-4101be08c54e",
     "ashby-troveo-8330b1ee-7006-4bf0-ad45-2d5c840e55d8",
     "ashby-troveo-b9f8566c-066d-4e5c-a5e2-644315c6b345",
@@ -71653,5 +71657,5 @@
     "wd-zoom-zoom-/job/Seattle-WA/Staff-AI-Engineer_R18761-1",
     "wd-zoom-zoom-/job/Seattle-WA/Staff-AI-Engineer_R19381-1"
   ],
-  "updated_at": "2026-12-18T02:04:39.483640+00:00"
+  "updated_at": "2026-12-18T05:29:41.459284+00:00"
 }
