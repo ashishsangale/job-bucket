@@ -54133,6 +54133,7 @@
     "lever-agile-defense-fd51b24e-dcbd-45e5-a6fc-ecde758dfee7",
     "lever-agiloft-1ac1e749-74bf-419c-96eb-beb00cc2eb39",
     "lever-agiloft-4811ba83-d78c-4bd3-8a50-995d930c834e",
+    "lever-agiloft-5111134a-7b66-40ab-a467-b252b9bf786f",
     "lever-agiloft-5372c895-388d-4313-ba0c-bec4b4b2129f",
     "lever-agiloft-718f44ca-433b-4a1d-ac72-01336d9dd259",
     "lever-agiloft-a5cfe609-4c3e-4396-a7fe-b17a8f5514eb",
@@ -54140,6 +54141,7 @@
     "lever-aircall-0d4eb848-2999-45a4-8d90-c2e1ba936469",
     "lever-aircall-cee775a1-2ac3-4ed3-8fac-72b87a602dc3",
     "lever-aledade-13c05dc3-40f2-4c18-a142-857ca40f113a",
+    "lever-aledade-1eae5dc4-c7c9-4827-bf0b-cab74351508f",
     "lever-aledade-1f5c4e2f-d8f7-4c55-aefb-d4bf300b1e6f",
     "lever-aledade-243babbd-9379-4984-ba89-98ddcf090ebf",
     "lever-aledade-5ffc665b-9384-44b7-bbee-14e4dd847a1b",
@@ -55354,6 +55356,8 @@
     "lever-loftorbital-34f8566b-dd24-42b3-8f34-a395ecb5c2c6",
     "lever-loftorbital-35006666-5231-48f8-b299-2bd7c7d0d86a",
     "lever-loftorbital-35d817d9-dada-4975-bb41-baa90d8b03f1",
+    "lever-loftorbital-48f12e1f-52a2-4036-a635-71c776b8891c",
+    "lever-loftorbital-4be1a9f6-127b-4369-9e87-2a4631adc51d",
     "lever-loftorbital-518d4f0a-d25a-4203-891a-94e8caf5ac5d",
     "lever-loftorbital-531e74b5-128c-4c44-8b3b-aebd86c0de7a",
     "lever-loftorbital-56c2054d-f930-40d7-a3db-5c0107d319a0",
@@ -55553,6 +55557,7 @@
     "lever-neighbor-282d287f-4564-4fbd-a394-7df9301235b6",
     "lever-neighbor-7d66629f-3f4b-41ee-a324-fe0154e13c46",
     "lever-nevados-113f670d-497c-432c-bd56-947cc0bf573c",
+    "lever-newwesterncorporate-541870bd-a966-4a49-84cb-b9302f2358b0",
     "lever-nextech-0c399c03-73a2-4f51-8005-6d20be094254",
     "lever-nextech-18313fab-9a03-404c-b865-db91b4c55fbc",
     "lever-nextech-1b546423-2370-43ac-ad33-08f1efe90271",
@@ -55668,6 +55673,7 @@
     "lever-picklerobot-64500145-17f2-49fa-81aa-90799f26d85b",
     "lever-picklerobot-7ba1e281-6f42-4c05-a898-01529866eebc",
     "lever-picklerobot-98a51dd5-de89-459b-946c-cc02cd8d5755",
+    "lever-picklerobot-eb8cd96f-e38d-472f-aba8-60c7ec79bbda",
     "lever-pingwind-04574532-71bf-401a-ad8a-7f0cf7ea0f95",
     "lever-pingwind-1de2241c-1acc-4968-b5cd-4e04fdffc98e",
     "lever-pingwind-24c3af2f-cc3d-41f8-952a-e009643b07b3",
@@ -71959,5 +71965,5 @@
     "wd-zoom-zoom-/job/Seattle-WA/Staff-AI-Engineer_R18761-1",
     "wd-zoom-zoom-/job/Seattle-WA/Staff-AI-Engineer_R19381-1"
   ],
-  "updated_at": "2026-12-21T15:29:29.660120+00:00"
+  "updated_at": "2026-12-21T19:22:24.314969+00:00"
 }
