@@ -58041,10 +58041,14 @@
     "wd-allstate-sourcing_event-/job/USA---NC-Remote/Arity---Software-Engineer-Intern_R36266",
     "wd-alpinephysicians-external-/job/USA-Colorado-Denver/AI-Engineer_R0002108",
     "wd-alpinephysicians-external-/job/USA-Colorado-Denver/Data-Engineer-III_R0002151",
+    "wd-alsacstjude-careersalsacstjude-/job/Memphis-TN/Data-Engineer-II_R0011401",
     "wd-alsacstjude-careersalsacstjude-/job/Memphis-TN/Engineer---Information-Security--Memphis--TN-_R0010731",
     "wd-alsacstjude-careersalsacstjude-/job/Memphis-TN/Engineer-II---AI-Platform_R0011107",
     "wd-alsacstjude-careersalsacstjude-/job/Memphis-TN/Engineer-II---Software--Memphis--TN-_R0011076",
+    "wd-alsacstjude-careersalsacstjude-/job/Memphis-TN/Quality-Engineer-III_R0011400",
+    "wd-alsacstjude-careersalsacstjude-/job/Memphis-TN/Software-Engineer-III---M365_R0011398",
     "wd-alsacstjude-careersalsacstjude-/job/Memphis-TN/Software-Engineer-III_R0011135",
+    "wd-alsacstjude-careersalsacstjude-/job/Memphis-TN/Software-Engineer-II_R0011399-1",
     "wd-alsacstjude-careersalsacstjude-/job/Memphis-TN/Software-Engineer-IV---Data-Platforms--Memphis--TN-or-Remote-in-USA-_R0010721",
     "wd-alsglobal-external-/job/Reno-Nevada-United-States-of-America/Metallurgical-Engineer---Junior_R6435-3",
     "wd-alston-externalcareer-/job/Atlanta/Developer-Intern_JR100986",
@@ -58354,6 +58358,7 @@
     "wd-appliedis-ais_careers-/job/USA-Remote/AI---M365-Security-and-Identity-Governance-Engineer_JR2026001373",
     "wd-appliedis-ais_careers-/job/USA-Remote/AI-Foundry-Platform-Engineer_JR2026001368-1",
     "wd-appliedis-ais_careers-/job/USA-Remote/Azure-Data---Databricks-Engineer_JR2026001377",
+    "wd-appliedis-ais_careers-/job/USA-Remote/Cloud-Migration-Test-Automation-Engineer_JR2026001422",
     "wd-appliedis-ais_careers-/job/USA-Remote/Power-Platform-Developer_JR2026001374-1",
     "wd-aptiv-aptiv_careers-/job/Agoura-Hills-CA---USA/Software-Engineer_J000702028",
     "wd-aptiv-aptiv_careers-/job/Boston-MA---USA/Executive-Officer-IT-Engineer_J000702792",
@@ -72264,5 +72269,5 @@
     "wd-zoom-zoom-/job/Seattle-WA/Staff-AI-Engineer_R18761-1",
     "wd-zoom-zoom-/job/Seattle-WA/Staff-AI-Engineer_R19381-1"
   ],
-  "updated_at": "2026-12-23T10:39:38.752951+00:00"
+  "updated_at": "2026-12-23T10:45:34.930908+00:00"
 }
