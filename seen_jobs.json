@@ -2315,6 +2315,7 @@
     "ashby-assured-3db85b9c-ffda-417a-8c17-7d5245d170ce",
     "ashby-assured-49f06676-8e82-4320-856b-7ad11cb91378",
     "ashby-assured-b1e0c5e5-dd62-4ece-afd7-f827d18d7be4",
+    "ashby-astra-34527903-a744-4039-a43d-0d2272866e56",
     "ashby-astra-51505047-17d3-4d1b-aef0-e35141a02dd7",
     "ashby-astra-c34d486b-4fc9-4c24-8a18-577fcd6d5194",
     "ashby-astro-mechanica-0a89c9a7-0b06-4bce-9847-684abe578c90",
@@ -3868,6 +3869,7 @@
     "ashby-first-resonance-73e0ff05-64a1-42b5-98c2-51b565f70955",
     "ashby-first-resonance-781fe213-4d9d-485a-8d5a-381be633d7c1",
     "ashby-first-resonance-8d6700c8-48be-423e-9d66-fe51816deeab",
+    "ashby-first-resonance-badb9560-c69f-4a97-acb0-9c20850b8867",
     "ashby-first-resonance-f116c1b3-d74e-4f6f-b96d-50b1734f70c8",
     "ashby-first-resonance-fdb3fcb7-2575-4fb2-b5d8-945a7aeab427",
     "ashby-firststreet-1bdbd95c-22bd-4217-8207-c5751b3c8fcc",
@@ -5337,6 +5339,7 @@
     "ashby-ltv-cda7c7df-2feb-4b8a-9076-4717bd1c2964",
     "ashby-lucidlink-655200bc-d808-41e5-85e1-c1e029ee3662",
     "ashby-lumana-492d998c-efe3-4519-9812-2ffe6738c8e3",
+    "ashby-lumana-86b74268-35d7-42e3-b404-7730c36f35b7",
     "ashby-lumana-b69dc202-281a-4b99-8642-4b47197b0e9a",
     "ashby-lumana-d8cb24c0-15fa-4bf1-8667-4a7dc2ab0a8e",
     "ashby-lumilens-22174c3f-5ab9-4a53-966c-3b559832f4d0",
@@ -6483,6 +6486,7 @@
     "ashby-payabli-cd2074e4-b45b-454d-a9f4-8608cc024804",
     "ashby-payabli-d67d3d94-ae6c-45f3-ab8a-791f45062262",
     "ashby-payscale-2fffaa19-1fe0-4572-afca-f7606dfeeeb7",
+    "ashby-payscale-be974743-d293-4f64-a6fb-e5804c0201e0",
     "ashby-payzen-inc-f62c00cd-e17c-4e90-a1c3-b1b108f3d517",
     "ashby-pear-vc-5d8b4241-8e3d-43db-ab67-0fdc05f10200",
     "ashby-pear-vc-60c555e2-40dd-4047-95e8-b1d66e40898f",
@@ -7619,6 +7623,7 @@
     "ashby-silver-d9623c22-88a7-456c-9fef-b6935d570e92",
     "ashby-silver-f69efa5f-3be5-4a6c-addd-6e5f43811e4f",
     "ashby-simple-ai-652b88c5-199e-41d1-86f6-c367d737a84e",
+    "ashby-simple-ai-8f9a0530-db8b-46fe-86bb-a1651ac6f87c",
     "ashby-simple-ai-9a5f5694-e066-4087-9a13-b1a62d8d8025",
     "ashby-simple-ai-bc8b4fee-f2df-4c15-9e91-c87cf1afd08c",
     "ashby-simpleclosure-59fe28bf-c22a-47c9-82a1-d0d30bdc5b81",
@@ -8622,6 +8627,7 @@
     "ashby-weave-841df1d3-5de6-4099-88c7-6d358fa36dfc",
     "ashby-weave-913a3ccc-03cb-4431-b069-0a351b5eabb8",
     "ashby-weave-a74db075-6a6e-4e1c-b756-008d65a1b410",
+    "ashby-weave-caddb6de-0c9c-4695-8f7c-84dc7bcd6447",
     "ashby-weave-cf9c971d-b348-4929-ac3d-412f11d48673",
     "ashby-weave-f0b8c0bf-751a-41db-b19c-1476ce90dfcb",
     "ashby-weave-f825d3a3-9b55-4613-b896-38d209e394a3",
@@ -72605,5 +72611,5 @@
     "wd-zoom-zoom-/job/Seattle-WA/Staff-AI-Engineer_R18761-1",
     "wd-zoom-zoom-/job/Seattle-WA/Staff-AI-Engineer_R19381-1"
   ],
-  "updated_at": "2026-12-30T02:08:04.030010+00:00"
+  "updated_at": "2026-12-30T02:46:20.974747+00:00"
 }
